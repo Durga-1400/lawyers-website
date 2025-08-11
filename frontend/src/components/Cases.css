@@ -1,0 +1,228 @@
+/* Base Layout */
+.case-studies-section {
+  padding: 4rem 1rem;
+  background-color: #f9fafb;
+}
+
+/* Card Styles */
+.case-studies-section .card {
+  background-color: #b4e0f1;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.case-studies-section .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+/* Icon Area */
+.case-studies-section .icon-box {
+  background-color: #e0f2ff;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Tags */
+.case-studies-section .tag {
+  padding: 0.4rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.case-studies-section .tag.year {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.case-studies-section .tag.category {
+  background-color: #dbeafe;
+  color: #1d4ed8;
+}
+
+/* Text Styling */
+.case-studies-section h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #111827;
+}
+
+.case-studies-section p {
+  color: #4b5563;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Result Highlight */
+.case-studies-section .result {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #059669;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 1rem;
+}
+
+/* Accordion Styling */
+[data-state='open'] > .accordion-trigger::after {
+  transform: rotate(90deg);
+}
+
+.accordion-trigger {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  color: #2563eb;
+  padding: 0.75rem 0;
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 1rem;
+}
+
+.accordion-content {
+  padding: 0.5rem 0 1rem;
+  color: #374151;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.accordion-content ul {
+  padding-left: 1.25rem;
+  list-style: none;
+}
+
+.accordion-content li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.accordion-content li::before {
+  content: '';
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  background-color: #10b981;
+  border-radius: 9999px;
+  margin-right: 0.75rem;
+}
+
+/* Responsive */
+@media (min-width: 1024px) {
+  .case-studies-section .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+/* Section Background */
+.case-studies-section {
+  padding: 4rem 1rem;
+  background-color: #f3f4f6; /* light gray */
+}
+
+/* Card Styling */
+.case-studies-section .card {
+  background-color: #c2ecf7; /* white card */
+  border-radius: 1rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05); /* subtle soft shadow */
+  padding: 2rem;
+  transition: transform 0.3s ease;
+  border: none; /* remove black border */
+}
+
+.case-studies-section .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.07);
+}
+
+/* Icon box inside card */
+.icon-box {
+  background-color: #e0f2fe; /* soft blue */
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+/* Card Tags */
+.tag {
+  display: inline-block;
+  padding: 0.4rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-right: 0.5rem;
+}
+
+.tag.year {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.tag.category {
+  background-color: #e0e7ff;
+  color: #3730a3;
+}
+
+/* Result highlight */
+.result {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #059669;
+  margin: 1rem 0;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 1rem;
+}
+
+/* Button inside card */
+.card button,
+.accordion-trigger {
+  background-color: #2563eb;
+  color: white;
+  font-weight: 600;
+  border: none;
+  padding: 0.6rem 1.25rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.card button:hover,
+.accordion-trigger:hover {
+  background-color: #1d4ed8;
+}
+
+/* Accordion Content */
+.accordion-content {
+  margin-top: 1rem;
+  color: #374151;
+  font-size: 0.95rem;
+  padding-left: 1rem;
+}
+
+.accordion-content li::before {
+  content: '✔';
+  color: #10b981;
+  margin-right: 0.5rem;
+}
+
+/* Responsive Grid */
+@media (min-width: 1024px) {
+  .case-studies-section .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}

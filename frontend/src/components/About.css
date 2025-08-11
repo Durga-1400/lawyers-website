@@ -1,0 +1,286 @@
+/* About Container */
+.about-container {
+  padding-top: 5rem;
+}
+
+/* Hero Section */
+.about-hero {
+  background-color: #1e3a8a;
+  color: white;
+  padding: 4rem 1rem;
+  text-align: center;
+  
+}
+
+.about-hero-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-hero-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.about-hero-description {
+  font-size: 1.125rem;
+  color: #dbeafe;
+  max-width: 1024px;
+  margin: 0 auto;
+}
+
+/* Story Section */
+.story-section {
+  background: #ffffff;
+  padding: 5rem 1rem;
+  margin-left: 3rem;
+}
+
+.story-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.story-grid {
+  display: flex;
+  flex-direction: row;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.story-content {
+  flex: 1;
+}
+
+.story-content h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #111827;
+}
+
+.story-content p {
+  color: #6b7280;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* Mission Card */
+.mission-card {
+  background-color: #e0f2fe;
+  padding: 2rem;
+  border-radius: 1rem;
+  flex: 1;
+}
+
+.mission-card h3 {
+  font-size: 1.25rem;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.mission-items {
+  list-style: none;
+  padding: 0;
+}
+
+.mission-item {
+  display: flex;
+  margin-bottom: 1rem;
+}
+
+.mission-icon {
+  color: #2563eb;
+  margin-right: 1rem;
+}
+
+.mission-item h4 {
+  margin-bottom: 0.25rem;
+  font-weight: bold;
+  color: #111827;
+}
+
+.mission-item p {
+  font-size: 0.875rem;
+  color: #374151;
+}
+
+/* Info Section */
+.info-section {
+  background-color: #f9fafb;
+  padding: 5rem 1rem;
+}
+
+.info-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.info-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.info-description {
+  color: #6b7280;
+}
+
+.accordion-container {
+  max-width: 1024px;
+  margin: 0 auto;
+}
+
+.accordion-item {
+  background: #fff;
+  padding: 1rem 1.5rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.accordion-trigger {
+  background: none;
+  border: none;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #111827;
+  width: 100%;
+  text-align: left;
+  padding: 1rem 0;
+  cursor: pointer;
+}
+
+.accordion-content {
+  padding-bottom: 1rem;
+  color: #6b7280;
+}
+
+/* Stats Section */
+.stats-section {
+  background: #ffffff;
+  padding: 5rem 1rem;
+  text-align: center;
+}
+
+.stats-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.stat-card {
+  background-color: #f9fafb;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  width: 250px;
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+.stat-label {
+  font-weight: 600;
+  color: #111827;
+}
+
+.stat-description {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+/* Values Section */
+.values-section {
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.values-header {
+  margin-bottom: 40px;
+}
+
+.values-title {
+  font-size: 2.5rem;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.values-description {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.values-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.value-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 30px 20px;
+  width: 280px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.value-card div {
+  color: #007bff;
+  margin-bottom: 15px;
+}
+
+.value-title {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.value-description {
+  font-size: 1rem;
+  color: #666;
+}
+
+.practice-areas-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.practice-area-card {
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.practice-area-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #333333;
+}
+
+.practice-area-content {
+  font-size: 16px;
+  color: #555555;
+  line-height: 1.6;
+}
